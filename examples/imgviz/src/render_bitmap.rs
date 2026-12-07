@@ -230,9 +230,11 @@ pub fn render_bitmap(
                         pos_offset: None,
                     };
 
+                    let mut geometry_params = common_params.clone();
+                    geometry_params.index_angle = direction.adjust_angle(0.0);
                     let display_list = match vectorize_disk_data(
                         &disk.read().unwrap(),
-                        &common_params,
+                        &geometry_params,
                         &render_params,
                         &vector_params,
                     ) {
