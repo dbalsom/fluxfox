@@ -177,7 +177,7 @@ pub fn render_bitmap(
         };
 
         let render_params = RenderTrackDataParams {
-            side: si as u8,
+            side: side as u8,
             decode: opts.decode,
             sector_mask: true,
             resolution: Default::default(),
